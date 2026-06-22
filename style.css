@@ -1,0 +1,108 @@
+body {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: black;
+}
+
+.halaman {
+  width: 900px;
+  margin: 20px auto;
+  background-color: white;
+  border: 3px solid blue;
+}
+
+.kiri {
+  background-color: #eeeeee;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 3px solid blue;
+}
+
+.kiri img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border: 4px solid black;
+}
+
+.kiri h2 {
+  color: blue;
+  margin-bottom: 5px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.menu li {
+  display: inline-block;
+  margin: 5px;
+}
+
+.menu a {
+  background-color: yellow;
+  border: 2px solid black;
+  color: blue;
+  display: inline-block;
+  padding: 6px 12px;
+  text-decoration: underline;
+}
+
+.kanan {
+  padding: 20px;
+}
+
+h1 {
+  color: red;
+  text-align: center;
+  font-size: 36px;
+  text-decoration: underline;
+}
+
+.pembuka {
+  text-align: center;
+  font-size: 18px;
+}
+
+section {
+  background-color: #f9f9f9;
+  border: 2px dashed gray;
+  margin: 18px 0;
+  padding: 15px;
+}
+
+section h2 {
+  color: green;
+  margin-top: 0;
+}
+
+.kotak-skill {
+  display: inline-block;
+  background-color: orange;
+  border: 2px solid black;
+  margin: 5px;
+  padding: 10px 18px;
+  font-weight: bold;
+}
+
+footer {
+  background-color: blue;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+@media (max-width: 950px) {
+  .halaman {
+    width: auto;
+    margin: 10px;
+  }
+
+  .menu li {
+    display: block;
+  }
+}
